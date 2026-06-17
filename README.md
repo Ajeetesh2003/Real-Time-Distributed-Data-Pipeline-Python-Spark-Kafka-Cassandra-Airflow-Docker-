@@ -45,10 +45,12 @@ The pipeline follows a modern streaming architecture:
 ```bash
 git clone [https://github.com/yourusername/your-repo-name.git](https://github.com/yourusername/your-repo-name.git)
 cd your-repo-name
+```
 
 **2. Boot the infrastructure:**
 ```bash
 docker compose up -d
+```
 
 **3. Boot the infrastructure:**
 * Open your browser and navigate to the Airflow UI at http://localhost:8080
@@ -57,7 +59,9 @@ docker compose up -d
 **4. Verfiy the data:**
 ```bash
 docker compose exec cassandra_db cqlsh -u cassandra -p cassandra -e "SELECT id, first_name, last_name, email FROM spark_streams.created_users LIMIT 10;"
+```
 
 **5. Teardown:**
 ```bash
 docker compose down
+```
