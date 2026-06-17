@@ -1,0 +1,22 @@
+# Python Virtual Environments
+.venv/
+venv/
+env/
+
+# Compiled Python Code
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+
+# Application Logs & Temporary Data
+logs/
+tmp/
+checkpoint/
+
+# Security & Secrets (CRITICAL)
+.env
+config/passwords.json
